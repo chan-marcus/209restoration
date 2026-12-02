@@ -9,13 +9,13 @@ const posts = (await getCollection('blog')).sort(
 ---
 <Base
   title="209 Restoration | Water Damage Guides"
-  description="Plain-language guides for Central Valley homeowners: what to do in the first hour of a water emergency, how insurance actually works, and more."
+  description="Guides for Central Valley homeowners: what to do in the first hour of a water emergency, how insurance actually works, and more."
 >
   <section>
     <div class="wrap">
       <span class="eyebrow">Guides</span>
       <h1>Read now or read wet</h1>
-      <p class="lede">Plain-language answers for Valley homeowners. Best read before you need them, still useful after.</p>
+      <p class="lede">Answers for Valley homeowners, best read before you need them and still useful after.</p>
       <div class="post-list">
         {posts.map((post) => (
           <a class="post-card" href={`/blog/${post.slug}/`}>

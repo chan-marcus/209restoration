@@ -49,7 +49,7 @@ Our [California insurance guide](/blog/water-damage-insurance-california/) walks
 - **Equipment day-count padding.** Drying equipment is billed per day per unit. Legitimate drying for most rooms is 3 to 5 days with daily moisture readings. Ask for the readings.
 - **Demolition beyond the moisture line.** Flood cuts should follow the meter, not the crew's schedule.
 
-A reputable operator explains scope in plain language, documents moisture readings, and does not need a signature in the first ten minutes.
+A reputable operator explains the scope clearly, documents moisture readings, and does not need a signature in the first ten minutes.
 
 ## Getting a number for your situation
 

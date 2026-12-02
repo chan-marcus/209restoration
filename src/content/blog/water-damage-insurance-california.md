@@ -4,7 +4,7 @@ description: "Which water losses homeowners insurance typically covers in Califo
 date: 2026-06-15
 ---
 
-Short answer: it depends entirely on where the water came from and how fast it happened. The same gallon of water in your hallway can be fully covered or fully excluded based on its origin story. Here is the map, in plain language. (This is general information, not legal or insurance advice; your policy language controls.)
+Short answer: it depends entirely on where the water came from and how fast it happened. The same gallon of water in your hallway can be fully covered or fully excluded based on its origin story. Here is the map. (This is general information, not legal or insurance advice; your policy language controls.)
 
 ## Usually covered: sudden and accidental
 
