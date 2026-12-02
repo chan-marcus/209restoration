@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" role="img" aria-labelledby="cwsT cwsD" font-family="Inter, -apple-system, Segoe UI, sans-serif">
+  <title id="cwsT">Three sources of water in a crawl space</title>
+  <desc id="cwsD">Cross section of a house on a raised foundation. One, surface water from a short downspout and soil sloping toward the house runs through the foundation vents during rain. Two, groundwater rises through the crawl space floor after days of rain and covers it evenly. Three, a leaking supply or drain pipe under the floor leaves a puddle in one spot, rain or not.</desc>
+  <rect width="760" height="360" rx="16" fill="#ffffff"/><rect width="760" height="360" rx="16" fill="none" stroke="#e4ebee"/>
+  <text x="30" y="42" font-size="15" font-weight="700" fill="#0e2433">Where crawl space water comes from</text>
+  <text x="30" y="64" font-size="12" fill="#54707c">Timing tells them apart: during rain, days after rain, or any time at all.</text>
+
+  <!-- ground and soil -->
+  <path d="M20 250 L60 250 L60 252 L400 252 L400 250 L410 250" fill="none" stroke="#cfdbe0" stroke-width="2"/>
+  <path d="M20 236 Q40 238 60 248" fill="none" stroke="#93a3ab" stroke-width="2"/>
+  <rect x="20" y="252" width="390" height="70" fill="#f7fafb"/>
+
+  <!-- house -->
+  <g stroke="#cfdbe0" stroke-width="2" fill="none">
+    <path d="M70 196 h320"/>
+    <path d="M70 196 v-60 h320 v60"/>
+    <path d="M54 136 l176 -52 l176 52"/>
+  </g>
+  <!-- stem walls -->
+  <rect x="70" y="196" width="10" height="72" fill="#cfdbe0"/>
+  <rect x="380" y="196" width="10" height="72" fill="#cfdbe0"/>
+  <!-- vent -->
+  <rect x="70" y="212" width="10" height="12" fill="#ffffff" stroke="#93a3ab"/>
+  <!-- joists -->
+  <g fill="#e4ebee">
+    <rect x="80" y="196" width="300" height="8"/>
+  </g>
+
+  <!-- 1 downspout and surface water -->
+  <path d="M62 140 v66 h-14" fill="none" stroke="#93a3ab" stroke-width="4" stroke-linecap="round"/>
+  <path d="M44 212 Q50 228 66 234 Q74 238 74 220" fill="none" stroke="#0a7486" stroke-width="2.5" stroke-dasharray="4 3"/>
+  <path d="M80 222 Q110 240 140 262" fill="none" stroke="#0a7486" stroke-width="2.5" stroke-dasharray="4 3"/>
+
+  <!-- crawl floor water -->
+  <rect x="80" y="258" width="300" height="10" fill="#0a7486" opacity=".18"/>
+  <!-- 2 groundwater arrows -->
+  <g stroke="#0a7486" stroke-width="2" fill="none">
+    <path d="M200 312 v-40"/><path d="M194 278 l6 -8 l6 8"/>
+    <path d="M250 312 v-40"/><path d="M244 278 l6 -8 l6 8"/>
+    <path d="M300 312 v-40"/><path d="M294 278 l6 -8 l6 8"/>
+  </g>
+
+  <!-- 3 pipe leak -->
+  <path d="M300 212 h70" stroke="#93a3ab" stroke-width="5" stroke-linecap="round"/>
+  <path d="M336 216 q-3 10 0 16 q3 -6 0 -16" fill="#8c4437"/>
+  <ellipse cx="336" cy="262" rx="22" ry="4" fill="#8c4437" opacity=".35"/>
+
+  <g font-size="11" font-weight="700" fill="#ffffff">
+    <circle cx="110" cy="236" r="13" fill="#0a7486"/><text x="110" y="240" text-anchor="middle">1</text>
+    <circle cx="170" cy="296" r="13" fill="#0a7486"/><text x="170" y="300" text-anchor="middle">2</text>
+    <circle cx="336" cy="190" r="13" fill="#8c4437"/><text x="336" y="194" text-anchor="middle">3</text>
+  </g>
+  <g font-size="10" fill="#93a3ab">
+    <text x="150" y="176">living space</text>
+    <text x="150" y="246">crawl space</text>
+    <text x="24" y="340">soil</text>
+  </g>
+
+  <rect x="430" y="92" width="300" height="236" rx="12" fill="#f7fafb" stroke="#e4ebee"/>
+  <g font-size="12">
+    <circle cx="456" cy="132" r="11" fill="#0a7486"/><text x="456" y="136" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+    <text x="478" y="130" font-weight="700" fill="#0e2433">Surface water</text>
+    <text x="478" y="148" font-size="11" fill="#54707c">during the storm, deepest on one side</text>
+
+    <circle cx="456" cy="204" r="11" fill="#0a7486"/><text x="456" y="208" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+    <text x="478" y="202" font-weight="700" fill="#0e2433">Groundwater</text>
+    <text x="478" y="220" font-size="11" fill="#54707c">days into a wet spell, covers it evenly</text>
+
+    <circle cx="456" cy="276" r="11" fill="#8c4437"/><text x="456" y="280" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+    <text x="478" y="274" font-weight="700" fill="#0e2433">Plumbing leak</text>
+    <text x="478" y="292" font-size="11" fill="#54707c">one spot, still wet in a dry week</text>
+  </g>
+</svg>
