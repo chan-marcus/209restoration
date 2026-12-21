@@ -13,7 +13,8 @@ export const NAMES = [
   'Mokelumne River', 'Tuolumne River', 'Stanislaus River', 'Stanislaus State',
   'Dry Creek', 'Old River', 'Corral Hollow', 'Crane Park', 'Library Park',
   'Lodi Lake', 'Woodward Park', 'Union Ranch', 'Del Webb', 'South Manteca',
-  'Atherton Corridor', 'Google Maps'
+  'Atherton Corridor', 'Google Maps',
+  'California Department of Public Health',
 ];
 
 const STREET = '(?:Road|Lane|Avenue|Boulevard|Street|Parkway|Way|Drive|Highway|Freeway|Bypass|Trail)';
