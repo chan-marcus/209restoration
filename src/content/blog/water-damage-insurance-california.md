@@ -2,6 +2,7 @@
 title: "Does Homeowners Insurance Cover Water Damage in California?"
 description: "Which water losses homeowners insurance typically covers in California, which it excludes, and how Central Valley homeowners can keep a claim from going sideways."
 date: 2026-06-15
+category: "Costs and Hiring"
 ---
 
 Short answer: it depends entirely on where the water came from and how fast it happened. The same gallon of water in your hallway can be fully covered or fully excluded based on its origin story. Here is the map. (This is general information, not legal or insurance advice; your policy language controls.)

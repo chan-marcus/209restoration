@@ -2,6 +2,7 @@
 title: "Crawl Space Water After Rain: What to Do"
 description: "Standing water under a raised foundation after a Valley storm. Where it comes from, what is safe to check yourself, and how long you have before rot and mold."
 date: 2026-12-02
+category: "Leaks and Flooding"
 image: /images/blog/crawl-space-water-sources.svg
 ---
 

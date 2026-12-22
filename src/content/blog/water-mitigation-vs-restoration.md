@@ -2,6 +2,7 @@
 title: "Water Mitigation vs Restoration: What's the Difference?"
 description: "Water mitigation stops the damage in 3 to 5 days; restoration rebuilds over weeks. What each includes, what it costs, and how insurance treats them."
 date: 2026-09-20
+category: "Cleanup and Drying"
 image: /images/blog/mitigation-vs-restoration.svg
 ---
 

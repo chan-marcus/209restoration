@@ -1,7 +1,8 @@
 ---
 title: "Water-Damaged Hardwood Floors: Can They Be Saved?"
-description: "Cupping, crowning or buckling after a leak? What each one means, how hardwood is actually dried, and when the boards have to come up."
+description: "Cupping, crowning or buckling after a leak? What each one means, how hardwood is dried, and when boards must come out."
 date: 2026-12-02
+category: "Cleanup and Drying"
 image: /images/blog/hardwood-water-damage-shapes.svg
 ---
 

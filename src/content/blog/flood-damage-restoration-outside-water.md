@@ -2,6 +2,7 @@
 title: "Flood Damage Restoration: Why Outside Water Is Different"
 description: "Floodwater is category 3 the moment it arrives, so almost nothing porous is saved. How flood damage restoration differs from a burst pipe cleanup."
 date: 2026-10-20
+category: "Leaks and Flooding"
 image: /images/blog/floodwater-vs-clean-water.svg
 ---
 

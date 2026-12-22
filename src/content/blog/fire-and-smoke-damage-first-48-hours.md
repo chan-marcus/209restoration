@@ -2,6 +2,7 @@
 title: "Fire and Smoke Damage Restoration: The First 48 Hours"
 description: "What happens after the fire department leaves: board up, soot and smoke damage, what can be cleaned, what gets thrown out, and what insurance covers."
 date: 2026-10-20
+category: "Fire and Storm"
 image: /images/blog/fire-first-48-hours.svg
 ---
 

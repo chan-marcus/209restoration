@@ -18,3 +18,6 @@ Astro static site, deployed to Cloudflare Pages on every push to `main`.
   " | 209 Restoration" to the title).
 - Pick topics from Search Console queries with real impressions and an average
   position of 25 or better.
+- Every post needs a `category` from `src/data/blog.ts` and a thumbnail:
+  add a scene to `scripts/blog-thumbs.py` and run it. The newest post is featured at
+  the top of the blog page. "Most Read" is a hand-kept list in `src/data/blog.ts`.

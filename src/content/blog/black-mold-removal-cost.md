@@ -2,6 +2,7 @@
 title: "Black Mold Removal: Cost, Process, and When to Call"
 description: "What black mold removal costs, how professional remediation actually works, and when a small patch is safe to clean yourself. A Central Valley guide."
 date: 2026-10-20
+category: "Mold"
 image: /images/blog/mold-removal-cost.svg
 ---
 

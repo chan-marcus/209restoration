@@ -2,6 +2,7 @@
 title: "Atmospheric River Season: How Central Valley Homes Flood and How to Get Ahead of It"
 description: "Why Stockton, Lodi, and Manteca homes flood during atmospheric river storms, which neighborhoods carry the most risk, and the prep that actually prevents damage."
 date: 2026-07-16
+category: "Fire and Storm"
 image: /images/blog/storm-entry-points.svg
 ---
 

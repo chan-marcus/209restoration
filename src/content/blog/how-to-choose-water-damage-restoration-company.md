@@ -2,6 +2,7 @@
 title: "How to Choose a Water Damage Restoration Company Near You"
 description: "Six checks before hiring a water damage restoration company, the red flags that mean hang up, and 7 questions to ask on the first call."
 date: 2026-09-20
+category: "Costs and Hiring"
 image: /images/blog/choosing-restoration-company.svg
 ---
 

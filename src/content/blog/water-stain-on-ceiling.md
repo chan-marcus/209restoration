@@ -2,6 +2,7 @@
 title: "Water Stain on Your Ceiling? How to Find the Source"
 description: "A ceiling water stain has four likely sources. How to narrow it down by timing, the signs that mean leave the room now, and what the repair involves."
 date: 2026-10-20
+category: "Leaks and Flooding"
 image: /images/blog/ceiling-stain-sources.svg
 ---
 

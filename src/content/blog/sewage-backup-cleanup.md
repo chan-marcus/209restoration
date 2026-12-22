@@ -2,6 +2,7 @@
 title: "Sewage Backup Cleanup: What to Do and What Gets Tossed"
 description: "A sewage backup is a biohazard, not a mess. What to do in the first 30 minutes, what has to be thrown out, whether insurance covers it, and why this is the one loss you should not clean yourself."
 date: 2026-08-02
+category: "Leaks and Flooding"
 image: /images/blog/sewage-salvage.svg
 ---
 

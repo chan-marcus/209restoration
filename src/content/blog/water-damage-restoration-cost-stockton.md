@@ -2,6 +2,7 @@
 title: "What Water Damage Restoration Actually Costs in Stockton (2026)"
 description: "Real price ranges for water extraction, drying, sewage cleanup, and mold remediation in Stockton and the Central Valley, plus what drives the number up or down."
 date: 2026-07-15
+category: "Costs and Hiring"
 image: /images/blog/cost-ranges-stockton.svg
 ---
 

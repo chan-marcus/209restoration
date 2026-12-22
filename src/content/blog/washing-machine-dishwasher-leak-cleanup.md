@@ -2,6 +2,7 @@
 title: "Washing Machine or Dishwasher Leak: Cleanup Guide"
 description: "An appliance leak spreads farther than it looks. Where the water goes, what to do in the first hour, and how to keep the next hose from failing."
 date: 2026-12-02
+category: "Leaks and Flooding"
 image: /images/blog/appliance-leak-sources.svg
 ---
 

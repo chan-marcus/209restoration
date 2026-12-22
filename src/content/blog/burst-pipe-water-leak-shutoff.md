@@ -2,6 +2,7 @@
 title: "Burst Pipe or Water Leak? Find the Shutoff First"
 description: "Where every water shutoff valve is in a Central Valley home, how to stop a burst pipe or leak fast, why Valley pipes fail, and the honest line between plumbing repair and water damage cleanup."
 date: 2026-08-09
+category: "Leaks and Flooding"
 image: /images/blog/water-shutoff-map.svg
 ---
 

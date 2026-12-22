@@ -2,6 +2,7 @@
 title: "Mold Inspection and Testing: When You Need It"
 description: "If you can see mold, you usually do not need a lab test. When a mold inspection is worth it, what a good one checks, and what tests cannot tell you."
 date: 2026-12-21
+category: "Mold"
 image: /images/blog/mold-inspection-or-test.svg
 ---
 

@@ -2,6 +2,7 @@
 title: "Storm Damage: Why Board Up Comes Before Repairs"
 description: "What to do in the first 48 hours after wind or storm damage opens a building: photograph, board up and tarp, then dry. Why insurance expects you to secure the property, and what happens if you wait."
 date: 2026-08-16
+category: "Fire and Storm"
 image: /images/blog/board-up-first-48.svg
 ---
 

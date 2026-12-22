@@ -2,6 +2,7 @@
 title: "How Long Does Water Damage Restoration Take?"
 description: "Water damage mitigation usually takes 3 to 5 days, with repairs adding 1 to 6 weeks. Here is the day-by-day timeline, what makes drying take longer, and why crews leave equipment running."
 date: 2026-07-28
+category: "Cleanup and Drying"
 image: /images/blog/restoration-timeline.svg
 ---
 

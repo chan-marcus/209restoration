@@ -2,6 +2,7 @@
 title: "The First Hour: What to Do When You Find Water in Your Home"
 description: "A step-by-step first hour checklist for Central Valley homeowners who just found standing water, a burst pipe, or a flooded room."
 date: 2026-07-01
+category: "Cleanup and Drying"
 ---
 
 You just stepped in it. Literally. Water where water should not be, and your brain is doing the thing where it wants to solve everything at once. Here is the order of operations, tuned for how homes in the 209 actually fail.

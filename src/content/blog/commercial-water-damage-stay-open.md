@@ -2,6 +2,7 @@
 title: "Commercial Water Damage: How to Limit Downtime"
 description: "A burst pipe or sprinkler can close a business for weeks. What to do first, how commercial drying works around open hours, and what to document."
 date: 2026-12-21
+category: "Cleanup and Drying"
 image: /images/blog/commercial-water-zones.svg
 ---
 

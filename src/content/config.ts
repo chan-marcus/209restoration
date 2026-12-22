@@ -1,4 +1,5 @@
 import { defineCollection, z } from 'astro:content';
+import { CATEGORIES } from '../data/blog';
 
 const blog = defineCollection({
   type: 'content',
@@ -6,6 +7,8 @@ const blog = defineCollection({
     title: z.string(),
     description: z.string(),
     date: z.date(),
+    // Topic on the blog page (src/data/blog.ts).
+    category: z.enum(CATEGORIES),
     image: z.string().optional()
   })
 });

@@ -2,6 +2,7 @@
 title: "24 Hour Board Up: What Happens When You Call"
 description: "A broken window, a kicked-in door or a car through the wall at midnight. What a 24 hour board up crew does, what to do first, and what can wait."
 date: 2026-12-21
+category: "Fire and Storm"
 image: /images/blog/board-up-call-steps.svg
 ---
 

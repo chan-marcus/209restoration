@@ -2,6 +2,7 @@
 title: "How Fast Does Mold Grow After Water Damage? (48 Hours)"
 description: "Mold starts in about 48 hours after a water leak. Here is the hour-by-hour timeline, the five places it hides, and when you need professional mold removal instead of bleach."
 date: 2026-07-25
+category: "Mold"
 image: /images/blog/mold-growth-timeline.svg
 ---
 

@@ -2,6 +2,7 @@
 title: "Emergency Water Extraction: What to Expect"
 description: "What 24 hour emergency water extraction looks like: arrival, how long it takes, what gets saved or removed, and how to prepare before the crew arrives."
 date: 2026-09-20
+category: "Cleanup and Drying"
 image: /images/blog/water-extraction-process.svg
 ---
 
